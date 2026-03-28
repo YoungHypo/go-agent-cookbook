@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "math-tools": {
+      "command": "/Users/haibomacmini/WorkStation/GSOC/mcp-demo/cmd/server/my-server",
+      "args": [],
+      "env": {}
+    }
+  }
+}

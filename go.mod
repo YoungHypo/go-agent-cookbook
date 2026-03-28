@@ -1,4 +1,4 @@
-module mcp-demo
+module go-agent-cookbook
 
 go 1.25.6
 

@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "math-tools": {
+      "command": "/Users/haibomacmini/WorkStation/GSOC/mcp-demo/cmd/server/my-server",
+      "args": [],
+      "env": {}
+    },
+    "sse-demo": {
+      "url": "http://localhost:8080/sse",
+      "headers": {
+        "X-User-ID": "user123"
+      }
+    }
+  }
+}
